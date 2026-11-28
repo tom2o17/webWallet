@@ -1,7 +1,7 @@
 import useStoreApi from './storeApi'
 import useWeb3 from './getWeb3'
 import './App.css'
-import { MenuItem, TextField } from 'material-ui'
+import { TextField } from 'material-ui'
 import { MuiThemeProvider } from 'material-ui/styles'
 
 function App() {
@@ -78,7 +78,7 @@ function App() {
             welcome to the Koinos <br /> ERC-20 Web3 Wallet
           </div>
           <div className="subheading">
-          <a href="https://github.com/tom2o17" target="_blank">Developed by: Thomas Clement</a>
+          <a href="https://github.com/tom2o17" target="_blank" rel="noreferrer">Developed by: Thomas Clement</a>
           </div>
         </div>
 
@@ -128,7 +128,7 @@ function App() {
         </div>
       </header>
       <div className="side-image">
-        <img src="koinos-cloud.svg" />
+        <img src="koinos-cloud.svg" alt="" />
       </div>
     </div>
   )
